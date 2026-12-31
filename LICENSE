@@ -5,7 +5,7 @@ Copyright (c) 2026, SlightlySuperior94 and the Acer legacy Hackintosh project
 This licence covers what this project wrote itself: the SMC5920G, SMC8730G, UVC5920G, Mic5920G, MixedWiFi, Model31-Tiger, TigerDisplay,
 PLimitFix and PLimitSync drivers, the property-only drivers named after the two laptops, the AspireSMC menu bar app and settings pane,
 Install Acer EFI, USB Installer Maker, Collect Logs, Legacy Software Update, Acer Setup, the scripts, HibernateGuard, TigerStart,
-LaptopDump, NoCaches, PickerPower and PickerMode, this project's ACPI tables, the build scripts, the documentation and the drawings.
+LaptopDump, the BIOS tools, NoCaches, PickerPower and PickerMode, this project's ACPI tables, the build scripts, the documentation and the drawings.
 Changes to other people's drivers (the patches and changed sources) are under the licence of the driver they change. Every other part
 keeps its own licence: see CREDITS.md and the folder LICENSES.
 

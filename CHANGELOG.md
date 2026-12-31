@@ -9,6 +9,7 @@ The first public release.
 - USB Installer Maker, Install Acer EFI, the AspireSMC menu bar app and settings pane, Legacy Software Update, Collect Logs and TV Tuner
 - `Get The Missing Parts.command` downloads the parts that we can't pass on ourselves, checks them and switches them on
 - A fix for Snow Leopard 10.6.8 stopping at start-up. The fault is in Apple's AppleHPET driver in 10.5 to 10.7. **It still waits for a test on the laptop**
+- [BIOS tools](docs/BIOS-TOOLS.md) for both laptops, with a guide: change BIOS settings, unlock the 8730G's hidden menus, save a copy of the BIOS, and look inside one
 
 What is different from the package on the laptops it was made on:
 

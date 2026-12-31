@@ -9,6 +9,7 @@ Mac OS X on the 18.4" Acer Aspire 8730G from 2008, with OpenCore, our own driver
 <p align="center">
 <a href="https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh/releases/latest"><b>Download</b></a> ·
 <a href="docs/INSTALL.md">Install guide</a> ·
+<a href="docs/BIOS-TOOLS.md">BIOS tools</a> ·
 <a href="docs/NOT-INCLUDED.md">Not included</a> ·
 <a href="docs/TROUBLESHOOTING.md">Troubleshooting</a> ·
 <a href="CREDITS.md">Credits</a>
@@ -41,6 +42,7 @@ You get the EFI, an app that makes installer sticks, an app that puts the EFI on
 | <img src="images/pane.png" width="40"> **AspireSMC settings pane** | Fan, battery, keyboard and trackpad, sound, displays and Wi-Fi in one place |
 | <img src="images/legacy-software-update.png" width="40"> **Legacy Software Update** | Apple's update catalogue for old systems as a simple list |
 | <img src="images/collect-logs.png" width="40"> **Collect Logs** | One zip with everything needed to find a fault |
+| **[BIOS tools](docs/BIOS-TOOLS.md)** | Set Acer's hidden BIOS settings, unlock the hidden menus for good, and look inside a BIOS |
 | **EFI** | OpenCore 1.0.8 with OpenDuet for this laptop's BIOS |
 
 ## The laptop

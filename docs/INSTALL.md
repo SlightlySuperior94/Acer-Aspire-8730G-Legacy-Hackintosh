@@ -32,7 +32,7 @@ If macOS says that the app or command is from an unknown developer: Control-clic
    If Windows is installed in IDE mode, it stops starting after this change. Change it back to start Windows.
 4. Save with **F10**.
 
-Everything else can stay the way Acer set it. Our laptop has BIOS 1.13.
+Everything else can stay the way Acer set it. Our laptop has BIOS 1.13. If you want more out of it, see [BIOS tools](BIOS-TOOLS.md).
 
 ## 4. Make the stick
 

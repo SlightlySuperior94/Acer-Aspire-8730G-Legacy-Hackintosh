@@ -59,6 +59,10 @@ This product includes software developed by Dortania and OpenCore Legacy Patcher
 
 Fifteen drivers from [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher), and the picker's pictures, sounds and three disk drivers from [OcBinaryData](https://github.com/acidanthera/OcBinaryData). They are not in the download and not in this repository.
 
+## Named in the BIOS guides, not included
+
+[FreeDOS](https://www.freedos.org) starts the 8730G's BIOS stick. .NetRoller 3D made the 5920G's BIOS for other graphics cards. [NASM](https://www.nasm.us) builds the two small DOS programs.
+
 ## Thanks
 
 We learned a great deal from [Dortania's guides](https://dortania.github.io), from the people who kept OS X going on Santa Rosa laptops in the forums of InsanelyMac and tonymacx86, from [linux-hardware.org](https://linux-hardware.org), and from the Linux drivers for the same chips.

@@ -48,5 +48,8 @@ Files that you take from a system you own are for your own laptop. Please don't 
 | **NVIDIA Web Driver** for 10.13.6 | It is NVIDIA's. The graphics chips these laptops came with don't need it |
 | **Set-ups for our 150 other laptops** | This release is about the two Acers |
 | **Rescue EFI, wallpapers, the old picker theme** | Not ours to give |
+| **Acer's BIOS files** | They are Acer's. [BIOS tools](BIOS-TOOLS.md) says which one you need and where it is on Acer's site. The 8730G's tool makes the unlocked BIOS from it on your own computer |
+| **5920G_MXM_V3.WPH**, the modded BIOS for other graphics cards in the 5920G | It is by .NetRoller 3D and has no licence. The list of it is in [this VOGONS thread](https://www.vogons.org/viewtopic.php?p=1427929) |
+| **BIOS dumps** | They hold serial numbers, and Acer's BIOS |
 | **Mac OS X itself** | From Apple, or from your own discs |
 | **Serial numbers** | Install Acer EFI makes your own: **Advanced > Serial Numbers > Make New Ones** |
