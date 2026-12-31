@@ -19,7 +19,7 @@ This takes you from the download to an Acer Aspire 8730G that starts Mac OS X or
 
 ## 2. Get the package ready
 
-1. Download `Acer-Legacy-Hackintosh-1.0.zip` from the [Releases page](../../../releases/latest) and unpack it. Keep the folder on the Mac's own disk, not on the stick.
+1. Download `Acer-Legacy-Hackintosh-1.0.zip` from the [Releases page](https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh/releases/latest) and unpack it. Keep the folder on the Mac's own disk, not on the stick.
 2. Double-click **Get The Missing Parts.command**. It downloads about 30 MB, checks every file and puts it in place. At the end it lists what is still missing. That list is normal: [Not included](NOT-INCLUDED.md) says which of those parts matter for you.
 
 If macOS says that the app or command is from an unknown developer: Control-click it, choose **Open**, then **Open** again. On macOS 15 and newer, go to **System Settings > Privacy & Security** and click **Open Anyway**.

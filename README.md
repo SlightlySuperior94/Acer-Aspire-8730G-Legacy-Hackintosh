@@ -7,7 +7,7 @@ Mac OS X on the 18.4" Acer Aspire 8730G from 2008, with OpenCore, our own driver
 </p>
 
 <p align="center">
-<a href="../../releases/latest"><b>Download</b></a> ·
+<a href="https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh/releases/latest"><b>Download</b></a> ·
 <a href="docs/INSTALL.md">Install guide</a> ·
 <a href="docs/NOT-INCLUDED.md">Not included</a> ·
 <a href="docs/TROUBLESHOOTING.md">Troubleshooting</a> ·
@@ -101,7 +101,7 @@ The built-in camera of our own 8730G was already dead, so we can't say anything 
 
 ## Quick start
 
-1. [Download](../../releases/latest) `Acer-Legacy-Hackintosh-1.0.zip` and unpack it on any Mac, or on a Hackintosh that already works.
+1. [Download](https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh/releases/latest) `Acer-Legacy-Hackintosh-1.0.zip` and unpack it on any Mac, or on a Hackintosh that already works.
 2. Double-click **Get The Missing Parts.command**. Do this on OS X 10.9 or newer.
 3. Open **USB Installer Maker**, choose the stick, the system and *Acer Aspire 8730G*, and click **Make Stick**.
 4. Start the laptop, press **F12** and choose the stick. Install the system.
@@ -133,7 +133,7 @@ The full list, with the exact file names and places: **[Not included](docs/NOT-I
 | [`Set-ups`](Set-ups) | The OpenCore configs, to read without the download |
 | [`docs`](docs) | The guides |
 
-The apps, the installer and everything both laptops use are in the [5920G repository](https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh). The finished drivers and apps are in the download on the [Releases page](../../releases).
+The apps, the installer and everything both laptops use are in the [5920G repository](https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh). The finished drivers and apps are in the download on the [Releases page](https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh/releases).
 
 ## Help and contributions
 
