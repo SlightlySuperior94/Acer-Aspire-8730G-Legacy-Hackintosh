@@ -10,7 +10,7 @@ These have a public source. The command downloads each one from there, checks it
 
 | Part | What it is for | From |
 |---|---|---|
-| HfsPlusLegacy.efi | Starting from Mac OS Extended disks quickly. Without it OpenCore's own OpenHfsPlus is used, which is very slow. In our test a recovery stick for 10.13 still hadn't started after ten minutes. With this one it took two | [OcBinaryData](https://github.com/acidanthera/OcBinaryData) |
+| HfsPlusLegacy.efi | Starting from Mac OS Extended disks quickly. Without it OpenCore's own OpenHfsPlus is used, which is very slow. In our test in a virtual machine a recovery stick for 10.13 took 17 minutes to start. With this one it took two | [OcBinaryData](https://github.com/acidanthera/OcBinaryData) |
 | apfs_aligned.efi | APFS disks. Without it OpenCore uses the driver on the disk itself | OcBinaryData |
 | ExFatDxeLegacy.efi | Seeing exFAT disks in the picker | OcBinaryData |
 | Pictures and sounds of the picker | Without them you see a plain text menu | OcBinaryData |
