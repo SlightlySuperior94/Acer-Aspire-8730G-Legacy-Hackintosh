@@ -41,7 +41,7 @@ You get the EFI, an app that makes installer sticks, an app that puts the EFI on
 | <img src="images/aspiresmc.png" width="40"> **AspireSMC** | Menu bar app: processor, graphics, battery, fan, temperatures, network, Keep Awake, AirPods, on-screen displays |
 | <img src="images/pane.png" width="40"> **AspireSMC settings pane** | Fan, battery, keyboard and trackpad, sound, displays and Wi-Fi in one place |
 | <img src="images/legacy-software-update.png" width="40"> **Legacy Software Update** | Apple's update catalogue for old systems as a simple list |
-| <img src="images/collect-logs.png" width="40"> **Collect Logs** | One zip with everything needed to find a fault |
+| <img src="images/collect-logs.png" width="40"> **Collect Logs** | One zip with everything needed to find a fault. Look through it before you share it |
 | **[BIOS tools](docs/BIOS-TOOLS.md)** | Set Acer's hidden BIOS settings, unlock the hidden menus for good, and look inside a BIOS |
 | **EFI** | OpenCore 1.0.8 with OpenDuet for this laptop's BIOS |
 
@@ -139,7 +139,7 @@ The apps, the installer and everything both laptops use are in the [5920G reposi
 
 ## Help and contributions
 
-Open an [issue](../../issues) and say which system, which graphics chip and which Wi-Fi card you have, and what you changed. A zip from **Collect Logs** helps most, but look through it before you put it on the internet: it is made to leave out serial numbers and network names, and you should still check.
+Open an [issue](../../issues) and say which system, which graphics chip and which Wi-Fi card you have, and what you changed. A zip from **Collect Logs** helps most, but look through it first. It is made to leave out serial numbers and network names, and you should still check. In 1.0 **the names of the accounts on your Mac are still in it**, in folder paths such as `/Users/name` and in file names. Replace them before the zip goes on the internet.
 
 The most useful reports right now: any system other than 10.9.5, and an 8730G with the 9300M GS or the Radeon.
 

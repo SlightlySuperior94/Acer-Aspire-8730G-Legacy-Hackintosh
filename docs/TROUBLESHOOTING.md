@@ -39,4 +39,4 @@ On newer systems, run `Extras/setup-sleep.command`.
 
 Open an [issue](../../../issues). Say which system, processor, graphics chip and Wi-Fi card you have, what you did, and what happened.
 
-**Collect Logs** (in the `Extras` folder, and in the pane) makes one zip that helps most. Look through it before you put it on the internet. It is made to leave out serial numbers and network names, but please check.
+**Collect Logs** (in the `Extras` folder, and in the pane) makes one zip that helps most. Look through it before you put it on the internet. It is made to leave out serial numbers and network names, but please check. In 1.0 **the names of the accounts on your Mac are still in it**, in folder paths such as `/Users/name` and in file names. Replace them before the zip goes on the internet.
