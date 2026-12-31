@@ -1,0 +1,12 @@
+BCM5764M 1.0.2: the 8730G's Ethernet chip (14e4:1684, BCM5784 family) on 10.5 and 10.6.
+Base: BCM5722D 5920G build, source round 1529n (2.5.5). patch.py = every change (5784 steps from Linux tg3 v6.1; 10.5 guards LEO105).
+10.5 i386: xnu-1228.9.59, IONetworkingFamily-47.3, IOPCIFamily-110, -D__MBUF_TRANSITION_ (Apple's own project setting).
+10.6 x86_64 + i386: xnu-1456.1.26 (10.6.0), IONetworkingFamily-62, IOPCIFamily-113; same imports when built against 65.2.1 (10.6.8).
+Checked: every import is in those systems' export lists or families; every override sits in the parent's table; x86_64 relocations 0 mismatches.
+Not checked: no 8730G has run it. GPL v3 (see README.md).
+1.0.1 (patch101.py on 1.0.0): finds the PCI Express and power capabilities instead of fixed offsets (1.0.0 wrote to the wrong ones; the family has PCIe at 0xCC),
+  refuses to start without a PCIe capability or on a chip that is not a 5784, clock-request off at 10/100 Mb, TSO off (boot-arg -bcm5764m-tso turns it on),
+  interrupts enabled only at the end of start(), receive threshold and producer index as in tg3. All three slices import exactly what 1.0.0 did.
+  Range is Darwin 9 and 10.0 - 10.3.99: Apple's driver has the chip from 10.6.4.
+Build: patch.py, patch101.py, then patch102.py on the BCM5722D source; all3.sh builds the three slices; mkplist.py writes the Info.plist. Paths in the scripts are the cloud machine's.
+1.0.2 (patch102.py on 1.0.1): chip id read from config space; word-swap bit set before the first register access. Imports unchanged, x86_64 868 relocations, 0 mismatches.
