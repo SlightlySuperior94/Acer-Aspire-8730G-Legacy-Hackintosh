@@ -39,4 +39,4 @@ On newer systems, run `Extras/setup-sleep.command`.
 
 Open an [issue](../../../issues). Say which system, processor, graphics chip and Wi-Fi card you have, what you did, and what happened.
 
-**Collect Logs** (in the `Extras` folder, and in the pane) makes one zip that helps most. Look through it before you put it on the internet. It is made to leave out serial numbers and network names, but please check. In 1.0 **the names of the accounts on your Mac are still in it**, in folder paths such as `/Users/name` and in file names. Replace them before the zip goes on the internet.
+**Collect Logs** (in the `Extras` folder, and in the pane) makes one zip that helps most. Look through it before you put it on the internet. It leaves out serial numbers and network names and writes user1, user2 for the accounts on your Mac, but please still check. A download from before the [renewal on 1 January 2027](https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh/blob/main/CHANGELOG.md) still writes the account names, so [download it again](https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh/releases/latest).

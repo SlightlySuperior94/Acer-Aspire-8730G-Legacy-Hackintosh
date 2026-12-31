@@ -139,7 +139,7 @@ The apps, the installer and everything both laptops use are in the [5920G reposi
 
 ## Help and contributions
 
-Open an [issue](../../issues) and say which system, which graphics chip and which Wi-Fi card you have, and what you changed. A zip from **Collect Logs** helps most, but look through it first. It is made to leave out serial numbers and network names, and you should still check. In 1.0 **the names of the accounts on your Mac are still in it**, in folder paths such as `/Users/name` and in file names. Replace them before the zip goes on the internet.
+Open an [issue](../../issues) and say which system, which graphics chip and which Wi-Fi card you have, and what you changed. A zip from **Collect Logs** helps most, but look through it first. It leaves out serial numbers and network names and writes user1, user2 for the accounts on your Mac, but please still check.
 
 The most useful reports right now: any system other than 10.9.5, and an 8730G with the 9300M GS or the Radeon.
 

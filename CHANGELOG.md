@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0, renewed on 1 January 2027
+
+Collect Logs no longer writes the names of the accounts on your Mac into its zip. They are user1, user2 there, in the text, in folder paths and in file names, and names of computers and mail addresses go as well. An account that is called like an everyday word, such as mark or max, is replaced where a name stands. That covers the small collectors for Ethernet, the SD card and Tiger too. Nothing else in the download changed. If you got it earlier, download it again before you share a zip from Collect Logs.
+
 ## 1.0 (1 January 2027)
 
 The first public release.
