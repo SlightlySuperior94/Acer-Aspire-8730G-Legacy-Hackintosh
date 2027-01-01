@@ -17,13 +17,13 @@ Mac OS X on the 18.4" Acer Aspire 8730G from 2008, with OpenCore, our own driver
 
 <p align="center">
 <img alt="OpenCore 1.0.8" src="https://img.shields.io/badge/OpenCore-1.0.8-1f6feb">
-<img alt="Works on 10.9.5" src="https://img.shields.io/badge/works%20on-10.9.5%20Mavericks-2ea043">
+<img alt="Runs on the laptop with 10.9.5 and 10.11.6" src="https://img.shields.io/badge/runs%20on%20the%20laptop-10.9.5%20and%2010.11.6-2ea043">
 <img alt="Set-ups for 10.5 to 26" src="https://img.shields.io/badge/set--ups%20for-10.5%20to%2026-1b7f79">
 </p>
 
 ---
 
-This laptop runs **10.9.5 Mavericks** in daily use with this package. The set-ups for 10.5 to macOS 26 are in the same download, and they start in a virtual machine. On the laptop itself they are still to be tried.
+This laptop runs **10.9.5 Mavericks** in daily use with this package, and **10.11.6 El Capitan** has run on it too. The set-ups for 10.5 to macOS 26 are in the same download. The other systems start in a virtual machine, and we have no report of them on this laptop yet.
 
 You get the EFI, an app that makes installer sticks, an app that puts the EFI on a disk, a menu bar app, a settings pane, and the sources of what we wrote for this laptop. The code that both laptops share is in the sister project, [Acer-Aspire-5920G-Legacy-Hackintosh](https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh). Both have the same download.
 
@@ -65,25 +65,27 @@ It starts as a `MacBookPro5,1`. There are also set-ups for the 9300M GS and for 
 
 ## What works
 
-"Works" means that we saw it on the laptop itself, on **10.9.5**, in its logs or in daily use.
+"Works" means that we saw it on the laptop itself, in its logs or in daily use. Mavericks has by far the most hours.
 
-| Works on 10.9.5 | |
-|---|---|
-| ✅ Graphics | Full HD on the built-in screen, brightness |
-| ✅ Sound | Speakers |
-| ✅ Ethernet | |
-| ✅ Wi-Fi | With a Broadcom card. The Wi-Fi key and its light work |
-| ✅ Bluetooth | |
-| ✅ Trackpad and keyboard | |
-| ✅ Battery, fan and temperatures | |
-| ✅ Sleep, wake and hibernation | Wake it with the power button |
-| ✅ TV tuner and fingerprint reader | Seen on USB. There is no app for the fingerprint reader |
+| Works | On | |
+|---|---|---|
+| ✅ Graphics | 10.9.5, 10.11.6 | Full HD on the built-in screen. Brightness was seen on 10.9.5 |
+| ✅ Sound | 10.9.5 | Speakers |
+| ✅ Ethernet | 10.9.5 | |
+| ✅ Wi-Fi | 10.9.5, 10.11.6 | With a Broadcom card. The Wi-Fi key and its light work on 10.9.5 |
+| ✅ Bluetooth | 10.9.5, 10.11.6 | On 10.11.6 we only saw its driver start |
+| ✅ Trackpad and keyboard | 10.9.5 | |
+| ✅ Battery, fan and temperatures | 10.9.5, 10.11.6 | |
+| ✅ Sleep and wake | 10.9.5, 10.11.6 | Wake it with the power button. On 10.11.6 it was seen once |
+| ✅ Hibernation | 10.9.5 | |
+| ✅ YouTube with VacuumTube | 10.9.5, 10.11.6 | From Extra Apps in Install Acer EFI. It plays real video |
+| ✅ TV tuner and fingerprint reader | 10.9.5 | Seen on USB. There is no app for the fingerprint reader |
 
 | In progress | |
 |---|---|
 | 🟡 Waking with the lid or a key | Only the power button wakes it for now. The cause is found, the fix is being made |
-| 🟡 Every other system, 10.5 to 26 | They start in a virtual machine with these set-ups. None was started on the laptop |
-| 🟡 10.5 Leopard | The normal set-up has no temperature driver, trackpad gestures or brightness. A second one, "With this laptop's own drivers", has them and was never started |
+| 🟡 10.5 to 10.8, 10.10, and 10.12 to 26 | They start in a virtual machine with these set-ups. We have no report of them on this laptop yet |
+| 🟡 10.5 Leopard | The normal set-up has no temperature driver, trackpad gestures or brightness. A second one, "With this laptop's own drivers", has them, and we have no report of it yet |
 | 🟡 Network copies | One long copy over the network stopped halfway. Not explained yet |
 
 | Limits | |
