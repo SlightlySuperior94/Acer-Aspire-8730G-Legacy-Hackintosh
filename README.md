@@ -78,7 +78,7 @@ It starts as a `MacBookPro5,1`. There are also set-ups for the 9300M GS and for 
 | ✅ Battery, fan and temperatures | 10.9.5, 10.11.6 | |
 | ✅ Sleep and wake | 10.9.5, 10.11.6 | Wake it with the power button. On 10.11.6 it was seen once |
 | ✅ Hibernation | 10.9.5 | |
-| ✅ YouTube with VacuumTube | 10.9.5, 10.11.6 | From Extra Apps in Install Acer EFI. It plays real video |
+| ✅ YouTube with VacuumTube | 10.9.5, 10.11.6 | It plays real video. It is [a separate download](https://github.com/SlightlySuperior94/VacuumTube/releases/tag/old-macs-2.1.3.23), and not in this one yet |
 | ✅ TV tuner and fingerprint reader | 10.9.5 | Seen on USB. There is no app for the fingerprint reader |
 
 | In progress | |
